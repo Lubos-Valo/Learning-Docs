@@ -1,0 +1,52 @@
+\documentclass{report}
+
+\usepackage{../../../common}
+
+\graphicspath{
+  {../../../../media/images/}
+}
+\addbibresource{../../../references.bib}
+
+\title{Základy programovania}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\part{Počítač}
+
+\chapter{Hardvér}
+
+Hardvér je fyzické vybavenie počítača.
+
+\chapter{Softvér}
+
+Softvér je programové vybavenie počítača.
+
+Programovanie je činnosť programátora, ktorou vytvára počítačové programy. Vyjadrenie algoritmu v programovacom jazyku sa nazýva \emph{program}.
+
+\emph{Algoritmus} je konečná postupnosť presných inštrukcií z inštrukčnej množiny, vedúca k vyriešeniu určitého problému alebo vykonaniu úlohy. Algoritmus musí byť zostavený len z vopred známych jednoduchých úkonov nazývaných ako \emph{inštrukcie}. Všetky možné inštrukcie, ktoré dokáže systém vykonať, vytvárajú súbor inštrukcií nazývaný ako \emph{inštrukčná množina}.
+
+Každý algoritmus musí spĺňať niekoľko podmienok:
+\begin{itemize}
+  \item Algoritmus musí byť \textbf{jednoznačný} (tzv. deterministický, nepodliehajúci náhode). Každý krok algoritmu musí byť presne a jednoznačne definovaný, nesmie existovať viacero možných výkladov toho istého kroku.
+  
+  Keďže prirodzený jazyk často neposkytuje dostatočnú presnosť, na zápis algoritmov sa používajú programovacie jazyky, v ktorých má každý príkaz jednoznačný význam.
+
+  \item Algoritmus musí byť \textbf{konečný} (tzv. rezultatívny, z anglického \enquote{result}=výsledok). Algoritmus musí skončiť po vykonaní konečného počtu krokov. Tento počet môže byť veľmi veľký a závisí od vstupných údajov, no pre každý konkrétny vstup musí byť konečný.
+
+  Postupy, ktoré túto podmienku nespĺňajú, sa označujú ako \emph{výpočtové metódy}. Špeciálnym príkladom nekonečnej výpočtovej metódy je reaktívny proces, ktorý priebežne reaguje na podnety z prostredia.
+
+  \item Algoritmus musí byť \textbf{univerzálny}. Algoritmus musí riešiť celú skupinu podobných úloh, nielen jeden konkrétny prípad. Napríklad algoritmus na výpočet obsahu obdĺžnika funguje pre ľubovoľné rozmery strán.
+  \item Algoritmus musí byť \textbf{vykonateľný}. Každý krok algoritmu musí byť realizovateľný vykonávateľom, teda človekom alebo počítačom.
+  \item Algoritmus musí mať \textbf{výstup}. \emph{Výstup} je výsledok práce algoritmu. Každý algoritmus musí poskytnúť aspoň jeden výsledok.
+  \item Algoritmus by mal mať \textbf{vstup}. \emph{Vstup} predstavuje prednastavené hodnoty, ktoré algoritmus spracováva. Pri rovnakých vstupných údajoch musí viesť k rovnakému výsledku.
+
+\end{itemize}
+
+\emph{Syntax} je súbor pravidiel pre správne písanie postupnosti znakov v jazyku.
+
+
+
+\end{document}

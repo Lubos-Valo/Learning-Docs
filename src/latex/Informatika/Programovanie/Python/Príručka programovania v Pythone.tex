@@ -1,0 +1,72 @@
+\documentclass{report}
+
+\usepackage{../../../common}
+\usepackage{xcolor}
+\usepackage{listings}
+
+\graphicspath{
+  {../../../../media/images/}
+}
+\addbibresource{../../../references.bib}
+
+\definecolor{codebackground}{RGB}{245,245,245}
+\definecolor{codecomment}{RGB}{0,128,100}
+\definecolor{codekeyword}{RGB}{40,70,160}
+\definecolor{codestring}{RGB}{180,80,50}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{codebackground},
+    commentstyle=\color{codecomment}\itshape,
+    keywordstyle=\color{codekeyword}\bfseries,
+    stringstyle=\color{codestring},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    rulecolor=\color{gray!30},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    numbersep=10pt,
+    tabsize=4,
+    showstringspaces=false,
+    captionpos=b
+}
+
+\lstset{style=mystyle}
+
+\title{Príručka programovania v Pythone}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\part{Úvod do programovania}
+
+\chapter{Jazyk Python}
+
+Python je univerzálny vysokoúrovňový interpretovaný programovací jazyk so širokým využitím v oblastiach webových stránok, aplikácií, hier, analýzy dát, strojového učenia, umelej inteligencie a mnoho ďalších. Je obľubeným jazykom pre začiatočných programátorov z dôvodu jednoduchosti a čitateľnosti kódu. V súčasnosti patrí Python medzi najpoužívanejšie programovacie jazyky na svete. Využívajú ho nie len programátori, ale aj odborníci v technických a prírodovedných odboroch.
+
+Python bol vytvorený v roku 1991 holandským programátorom Guidom van Rossumom. Pri jeho návrhu sa kládol dôraz na jednoduchosť, prehľadnosť a produktivitu programátora. Filozofiu jazyka vystihuje dokument The Zen of Python, ktorého základnou myšlienkou je, že \enquote{jednoduché je lepšie ako zložité} a \enquote{čitateľnosť sa počíta}.
+
+Python sa odlišuje od ostatných programovacích jazykov svojou jednoduchou a intuitívnou syntaxou podobnej ľudskej reči. Na ohraničenie blokov sa nepoužívajú zložené zátvorky \enquote{\{ \}}, ale správne zarovnanie riadkov. Vďaka tomu sú programy kratšie a čitateľnejšie.
+
+Python je multiplatformný programovací jazyk, čo znamená, že programy vytvorené v Pythone môžu byť spúšťané na rôznych operačných systémoch bez potreby výrazných úprav zdrojového kódu. Rovnaký program môže fungovať na systémoch Windows, Linux aj macOS.
+
+Python je interpretovaný jazyk, čo znamená, že zdrojový kód sa vykonáva prostredníctvom interpretera bez potreby predchádzajúceho prekladu do strojového kódu.
+
+Zdrojový kód v jazyku Python sa ukladá do súborov s príponou .py. Na jeho tvorbu možno použiť jednoduché textové editory alebo integrované vývojové prostredia (IDE), napríklad Visual Studio Code, PyCharm alebo Thonny, ktorý je obzvlášť vhodný pre začiatočníkov.
+
+Python podporuje viacero programovacích paradigiem, ale s dôrazom na objektovo orientované programovanie.
+
+\chapter{Spúštanie prvého programu}
+
+\begin{lstlisting}[language=Python, caption={Example Python code}]
+print("Ahoj, svet!")
+\end{lstlisting}
+
+\part{Premenné a údajové typy}
+
+\chapter{Úvod do programovania}
+
+
+\end{document}
