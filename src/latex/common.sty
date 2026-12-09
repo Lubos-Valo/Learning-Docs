@@ -7,6 +7,7 @@
 \RequirePackage{microtype}
 \RequirePackage{ragged2e}
 \RequirePackage{lipsum}
+\RequirePackage{fontawesome5}
 
 % Mathematics
 \RequirePackage{amsmath}
@@ -31,15 +32,16 @@
 \RequirePackage{tabularx}
 \RequirePackage[most]{tcolorbox}
 \RequirePackage{paracol}
+\RequirePackage{listings}
 
 % Figures
 \RequirePackage{graphicx}
-\RequirePackage{xcolor}
 \RequirePackage{float}
 \RequirePackage{caption}
 \RequirePackage{subcaption}
 \RequirePackage{rotating}
 \RequirePackage{tikz}
+\RequirePackage{xcolor}
 
 % Bibliography
 \RequirePackage{csquotes}
@@ -76,3 +78,79 @@
 \newtheorem{example}{Príklad}
 
 \usetikzlibrary{patterns}
+
+% Admonitions
+\tcbset{
+    admonition/.style={
+        enhanced,
+        breakable,
+        boxrule=0pt,
+        frame hidden,
+        borderline west={3pt}{0pt}{#1},
+        colback=#1!5,
+        colbacktitle=#1!20,
+        coltitle=#1!80!black,
+        fonttitle=\bfseries,
+        before title={\par\smallskip},
+        after title={\par\smallskip},
+        left=3mm,
+        right=3mm,
+        top=2mm,
+        bottom=2mm,
+        arc=1mm,
+        title filled,
+        before skip=10pt,
+        after skip=10pt
+    }
+}
+
+\newtcolorbox{admonitionnote}{
+    admonition=olive,
+    title={\faStickyNote\ Poznámka},
+}
+
+\newtcolorbox{admonitioninfo}{
+    admonition=teal,
+    title={\faInfoCircle\ Informácia},
+}
+
+\newtcolorbox{admonitiontip}{
+    admonition=cyan,
+    title={\faLightbulb\ Tip}
+}
+
+\newtcolorbox{admonitionexample}{
+    admonition=violet,
+    title={\faCode\ Príklad}
+}
+
+\newtcolorbox{admonitionquote}{
+    admonition=gray,
+    title={\faQuoteLeft\ Citácia}
+}
+
+\newtcolorbox{admonitionsumary}{
+    admonition=brown,
+    title={\faClipboardList\ Zhrnutie}
+}
+
+\newtcolorbox{admonitionquestion}{
+    admonition=magenta,
+    title={\faQuestionCircle\ Otázka}
+}
+
+\newtcolorbox{admonitionwarning}{
+    admonition=orange,
+    title={\faExclamationTriangle\ Upozornenie}
+}
+
+\newtcolorbox{admonitionerror}{
+    admonition=red,
+    title={	\faTimesCircle\ Chyba}
+}
+
+\newtcolorbox{admonitionbug}{
+    admonition=purple,
+    title={\faBug\ Bug}
+}
+

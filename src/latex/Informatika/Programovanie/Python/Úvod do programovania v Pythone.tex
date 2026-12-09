@@ -1,0 +1,96 @@
+\documentclass{report}
+
+\usepackage{../../../common}
+
+
+\graphicspath{
+  {../../../../media/images/}
+}
+\addbibresource{../../../references.bib}
+
+\definecolor{codebackground}{RGB}{245,245,245}
+\definecolor{codecomment}{RGB}{0,128,100}
+\definecolor{codekeyword}{RGB}{40,70,160}
+\definecolor{codestring}{RGB}{180,80,50}
+
+\lstdefinestyle{codestyle}{
+    backgroundcolor=\color{codebackground},
+    commentstyle=\color{codecomment}\itshape,
+    keywordstyle=\color{codekeyword}\bfseries,
+    stringstyle=\color{codestring},
+    basicstyle=\ttfamily\small,
+    breaklines=true,
+    frame=single,
+    rulecolor=\color{gray!30},
+    numbers=left,
+    numberstyle=\tiny\color{gray},
+    numbersep=10pt,
+    tabsize=4,
+    showstringspaces=false,
+    captionpos=b
+}
+\lstset{style=codestyle}
+
+\title{Úvod do programovania v Pythone}
+
+\begin{document}
+
+\maketitle
+\tableofcontents
+
+\part{Úvod do programovania}
+
+\chapter{Jazyk Python}
+
+Python je univerzálny vysokoúrovňový interpretovaný programovací jazyk so širokým využitím v oblastiach webových stránok, aplikácií, hier, analýzy dát, strojového učenia, umelej inteligencie a mnoho ďalších. Je obľubeným jazykom pre začiatočných programátorov z dôvodu jednoduchosti a čitateľnosti kódu. V súčasnosti patrí Python medzi najpoužívanejšie programovacie jazyky na svete. Využívajú ho nie len programátori, ale aj odborníci v technických a prírodovedných odboroch.
+
+Python bol vytvorený v roku 1991 holandským programátorom Guidom van Rossumom. Pri jeho návrhu sa kládol dôraz na jednoduchosť, prehľadnosť a produktivitu programátora. Filozofiu jazyka vystihuje dokument The Zen of Python, ktorého základnou myšlienkou je, že \enquote{jednoduché je lepšie ako zložité} a \enquote{čitateľnosť sa počíta}.
+
+Python sa odlišuje od ostatných programovacích jazykov svojou jednoduchou a intuitívnou syntaxou podobnej ľudskej reči. Na ohraničenie blokov sa nepoužívajú zložené zátvorky \enquote{\{ \}}, ale správne zarovnanie riadkov. Vďaka tomu sú programy kratšie a čitateľnejšie.
+
+Python je multiplatformný programovací jazyk, čo znamená, že programy vytvorené v Pythone môžu byť spúšťané na rôznych operačných systémoch bez potreby výrazných úprav zdrojového kódu. Rovnaký program môže fungovať na systémoch Windows, Linux aj macOS.
+
+Python je interpretovaný jazyk, čo znamená, že zdrojový kód sa vykonáva prostredníctvom interpretera bez potreby predchádzajúceho prekladu do strojového kódu.
+
+Zdrojový kód v jazyku Python sa ukladá do súborov s príponou .py. Na jeho tvorbu možno použiť jednoduché textové editory alebo integrované vývojové prostredia (IDE), napríklad Visual Studio Code, PyCharm alebo Thonny, ktorý je obzvlášť vhodný pre začiatočníkov.
+
+Python podporuje viacero programovacích paradigiem, ale s dôrazom na objektovo orientované programovanie.
+
+\chapter{Spúšťanie prvého programu}
+
+\begin{lstlisting}[language=Python, caption={Prvý program v Pythone}]
+print("Ahoj, svet!")
+\end{lstlisting}
+
+\part{Premenné a údajové typy}
+
+\emph{Premenná} je pomenované miesto v pamäti počítača, do ktorého môžeme ukladať údaje a neskôr ich používať alebo meniť počas vykonávania programu. Každá premenná má názov, adresu, hodnotu a typ.
+
+\emph{Názov} alebo \emph{identifikátor} je meno, pod ktorým k premennej pristupujeme. Názov je tvorený postupnosťou znakov. Platný názov v Pythone musí spĺňať tieto pravidlá:
+\begin{itemize}
+  \item Názov musí obsahovať iba písmená abecedy (A--Z alebo a--z), číslice (0--9) alebo podčiarkovník (\_).
+  \item Názov musí začínať písmenom abecedy alebo podčiarkovníkom.
+  \item Názov nesmie byť zhodný s rezervovaným slovom jazyka Python (napr. \texttt{if}, \texttt{for}, \texttt{while}, \texttt{class}, \texttt{def}).
+\end{itemize}
+
+\emph{Rezervované slová} (angl. keywords) majú v jazyku Python špeciálny význam a nemožno ich používať ako názvy. Samostatný podčiarkovník sa často používa ako zástupný identifikátor, keď hodnotu nepotrebujeme.
+
+\begin{admonitioninfo}
+  Názvy začínajúce podčiarkovníkom nemajú žiadny špeciálny syntaktický význam, ale predstavujú zásadu, ktorou programátor naznačuje spôsob používania premennej. Takáto premenná sa považuje za internú (nevernú) súčasť modulu alebo triedy. Python síce nebráni jej použitiu mimo daného modulu alebo triedy, ale ostatným programátorom naznačuje, že táto premenná je určená na vnútorné použitie, nemala by sa používať priamo zvonku.
+\end{admonitioninfo}
+
+\emph{Adresa premennej} je presné miesto v operačnej pamäti počítača, kde je uložená hodnota, s ktorou premenná pracuje. Každé miesto v pamäti má svoju jedinečnú adresu. Adresa má tvar kladného celého čísla, ktoré identifikuje konkrétnu pamäťovú bunku alebo skupinu pamäťových buniek. Programátor v jazyku Python zvyčajne s adresami nepracuje priamo, pretože ich správu zabezpečuje interpreter.
+
+\emph{Hodnota premennej} je údaj uložený v pamäti na adrese premennej. Každá hodnota uložená v pamäti sa nachádza na určitej adrese a premenná slúži na prístup k tejto hodnote bez potreby poznať jej skutočné umiestnenie v pamäti. Hodnota premennej sa môže počas vykonávania programu meniť, preto majú premenné svoj názov.
+
+\emph{Údajový typ} (skrátene \emph{typ}) určuje rozsah hodnôt, ktorý môže premenná nadobúdať a tiež množinu operácií, ktoré je možné s týmito hodnotami vykonávať. Údajový typ stanovuje, koľko miesta v pamäti hodnota zaberá a akým spôsobom bude údaj spracovávaný a zobrazovaný.
+
+
+Počítač ukladá všetky údaje do pamäte vo forme núl a jednotiek. Aby vedel, či má určitú postupnosť bitov interpretovať ako číslo, text alebo logickú hodnotu, potrebuje poznať jej údajový typ.
+
+
+\part{Rozsah platnosti}
+
+
+
+\end{document}
