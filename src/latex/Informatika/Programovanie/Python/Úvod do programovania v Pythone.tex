@@ -38,7 +38,11 @@
 \maketitle
 \tableofcontents
 
-\part{Úvod do programovania}
+\part{Úvod do počítačov a programovania}
+
+\chapter{Počítač}
+
+Počítač ukladá všetky údaje do pamäte vo forme núl a jednotiek. Najmenšia jednotka úložného priestoru sa nazýva \emph{bit}. Jeden bit dokáže reprezentovať len dve hodnoty, nulu alebo jednotku. Postupnosť ôsmych bitov sa nazýva \emph{bajt} (angl. \emph{byte}, značka \emph{B}). Jeden bajt dokáže reprezentovať 256 rôznych hodnôt. Pre väčšie hodnoty je nutné použiť dva a viac bajtov za sebou. Veľkosť údaja v pamäti predstavuje počet bitov alebo bajtov potrebných na uloženie hodnoty daného údajového typu.
 
 \chapter{Jazyk Python}
 
@@ -75,21 +79,33 @@ print("Ahoj, svet!")
 
 \emph{Rezervované slová} (angl. keywords) majú v jazyku Python špeciálny význam a nemožno ich používať ako názvy. Samostatný podčiarkovník sa často používa ako zástupný identifikátor, keď hodnotu nepotrebujeme.
 
-\begin{admonitioninfo}
+\begin{admonitionnote}
   Názvy začínajúce podčiarkovníkom nemajú žiadny špeciálny syntaktický význam, ale predstavujú zásadu, ktorou programátor naznačuje spôsob používania premennej. Takáto premenná sa považuje za internú (nevernú) súčasť modulu alebo triedy. Python síce nebráni jej použitiu mimo daného modulu alebo triedy, ale ostatným programátorom naznačuje, že táto premenná je určená na vnútorné použitie, nemala by sa používať priamo zvonku.
+\end{admonitionnote}
+
+\emph{Adresa premennej} (angl. \emph{address}) je presné miesto v operačnej pamäti počítača, kde je uložená hodnota, s ktorou premenná pracuje. Každé miesto v pamäti má svoju jedinečnú adresu. Adresa má tvar kladného celého čísla, ktoré identifikuje konkrétnu pamäťovú bunku alebo skupinu pamäťových buniek. Programátor v jazyku Python zvyčajne s adresami nepracuje priamo, pretože ich správu zabezpečuje interpreter.
+
+\emph{Hodnota premennej} (angl. \emph{value}) je údaj uložený v pamäti na adrese premennej. Každá hodnota uložená v pamäti sa nachádza na určitej adrese a premenná slúži na prístup k tejto hodnote bez potreby poznať jej skutočné umiestnenie v pamäti. Hodnota premennej sa môže počas vykonávania programu meniť, preto majú premenné svoj názov. Sama o sebe je hodnota len údaj. Aby počítač vedel, ako má hodnotu spracovať, musí mať definovaný údajový typ.
+
+\emph{Údajový typ} (skrátene \emph{typ}, angl. \emph{data type}) určuje rozsah hodnôt, ktorý môže premenná nadobúdať a tiež množinu operácií, ktoré je možné s týmito hodnotami vykonávať. Rozsah hodnôt sú všetky možné hodnoty, ktoré premenná môže nadobúdať. Údajový typ stanovuje, koľko miesta v pamäti premenná zaberá na to, aby mohla v sebe uchovávať tieto hodnoty. Premenné, ktoré potrebujú väčší rozsah hodnôt, vyžadujú viac súvislých bajtov na reprezentáciu údajov. Okrem pamäte údajový typ priraďuje hodnote význam. Proces priraďovania významu nejakému údaju sa nazýva \emph{interpretácia}. Údaj môžeme interpretovať ako číslo, text, logickú hodnotu atď. Podľa toho, ako údaj interpretujeme, vieme určiť, aké operácie dávajú zmysel pre danú premennú. Číselné premenné vieme napríklad sčítať, odčítať, násobiť, deliť, textové reťazce vieme spájať, rozdeliť, obrátiť, skrátiť.
+
+\emph{Vstavaný typ} (angl. \emph{primitive type}) je základný údajový typ, ktorý nie je tvorený z iných údajových typov. Slúži na reprezentáciu najjednoduchších druhov údajov. Je súčasťou programovacieho jazyka, nie je potrebné ho vytvárať alebo definovať. Väčšina vstavaných typov je priamo podporovaná procesorom ako napríklad celé a reálne čísla. Zložitejšie údajové štruktúry vznikajú kombináciou alebo organizáciou údajov reprezentovaných vstavanými typmi. Medzi vstavané typy patria celé čísla, reálne čísla, logické hodnoty a textové reťazce.
+
+Vstavaný typ \texttt{int} (skratka z anglického \emph{integer}) slúži na reprezentáciu celých čísel bez desatinnej časti. Môže nadobúdať kladné, záporné aj nulové hodnoty. Podporuje bežné aritmetické operácie. V Pythone nemá pevnú veľkosť, jeho rozsah je obmedzený iba dostupnou pamäťou.
+
+Vstavaný typ \texttt{float} (z anglického \emph{floating-point number}, číslo s pohyblivou bodkou) reprezentuje reálne čísla s desatinnou časťou. Umožňuje ukladať približné hodnoty reálnych čísel. Niektoré čísla nie je možné reprezentovať úplne presne.
+
+\begin{admonitionnote}
+  Python využíva štandard IEEE 754 na reprezentáciu reálnych čísel.
+\end{admonitionnote}
+
+Vstavaný typ \texttt{bool} (z anglického \emph{boolean}) reprezentuje pravdivostné hodnoty.
+
+\begin{admonitioninfo}
+  Typ \texttt{bool} je pomenovaný podľa anglického matematika a logika Georgea Boolea (roky 1815--1864), ktorý vytvoril systém formálnej logiky dnes známy ako Booleova algebra (angl. Boolean Algebra). Boole zistil, že mnohé logické úvahy možno vyjadriť pomocou dvoch hodnôt: pravda (angl. True) a nepravda (angl. False). Práve na tomto princípe fungujú moderné počítače.
 \end{admonitioninfo}
 
-\emph{Adresa premennej} je presné miesto v operačnej pamäti počítača, kde je uložená hodnota, s ktorou premenná pracuje. Každé miesto v pamäti má svoju jedinečnú adresu. Adresa má tvar kladného celého čísla, ktoré identifikuje konkrétnu pamäťovú bunku alebo skupinu pamäťových buniek. Programátor v jazyku Python zvyčajne s adresami nepracuje priamo, pretože ich správu zabezpečuje interpreter.
-
-\emph{Hodnota premennej} je údaj uložený v pamäti na adrese premennej. Každá hodnota uložená v pamäti sa nachádza na určitej adrese a premenná slúži na prístup k tejto hodnote bez potreby poznať jej skutočné umiestnenie v pamäti. Hodnota premennej sa môže počas vykonávania programu meniť, preto majú premenné svoj názov.
-
-\emph{Údajový typ} (skrátene \emph{typ}) určuje rozsah hodnôt, ktorý môže premenná nadobúdať a tiež množinu operácií, ktoré je možné s týmito hodnotami vykonávať. Údajový typ stanovuje, koľko miesta v pamäti hodnota zaberá a akým spôsobom bude údaj spracovávaný a zobrazovaný.
-
-
-Počítač ukladá všetky údaje do pamäte vo forme núl a jednotiek. Aby vedel, či má určitú postupnosť bitov interpretovať ako číslo, text alebo logickú hodnotu, potrebuje poznať jej údajový typ.
-
-
-\part{Rozsah platnosti}
+Vstavaný typ \texttt{str} (z anglického \emph{string}, v preklade \emph{reťazec}) slúži na reprezentáciu textu. Text sa skladá z usporiadanej postupnosti znakov. Môže obsahovať písmená, číslice aj špeciálne znaky. Podporuje indexovanie a rezanie reťazcov.
 
 
 
